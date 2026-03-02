@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaSJP</title>
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Font CORRIGIDO -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Splash CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    #splash {
+      background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      position: fixed;
+      width: 100%;
+      z-index: 9999;
+      transition: opacity 0.5s ease;
+    }
+
+    .splash-content {
+      text-align: center;
+    }
+
+    .logo-anim {
+      font-size: 3rem;
+      font-weight: 800;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.7; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <div class="splash-content">
+    <h1 class="logo-anim">ConectaSJP</h1>
+    <p>Conectando você ao melhor da cidade</p>
+  </div>
+</div>
+
+<div id="app" style="display:none;"></div>
+
+<nav class="bottom-nav" style="display:none;">
+  <button onclick="navigate('home')"><i class="fas fa-home"></i></button>
+  <button onclick="navigate('busca')"><i class="fas fa-search"></i></button>
+  <button onclick="navigate('favoritos')"><i class="fas fa-heart"></i></button>
+  <button onclick="navigate('perfil')"><i class="fas fa-user"></i></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
